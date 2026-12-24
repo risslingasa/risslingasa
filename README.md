@@ -1,20 +1,39 @@
-<h1 align="center">Hi 👋, I'm Nor Elriss Lingasa</h1>
-<h3 align="center">A Passionate Full Stack Web Developer from Philippines</h3>
+<a href="https://github.com/risslingasa"><img src="https://www.gitskins.com/api/section/creative-hero?username=risslingasa&amp;pal=lime&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155866713%3Fu%3D9f3f9ae453878987d2c90f34753f9b1721abd557%26v%3D4" width="100%" alt="Hi, I'm RissLee" /></a>
 
-<img src="https://camo.githubusercontent.com/d972b3fdd96f5bcda3cb22db4be78c78db577b6a4aa58d779523cc1f598f1e8d/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966" align="right" width="200" />
+<p><a href="https://github.com/risslingasa">GitHub</a> &nbsp;/&nbsp; <a href="https://risslingasadev.vercel.app/">Website</a></p>
 
-- 📫 How to reach me **risslingasa@gmail.com**
-- ⚡ Fun fact **I love watching anime**
+## (01) About
 
-<h3 align="left">Connect with me:</h3>
+Web Developer | Ai Automation Specialist
 
-<p align="left">
+Right now I'm working on **[Masjid-finder](https://github.com/risslingasa/Masjid-finder)**: Locate nearby masjids instantly, check accurate daily prayer and Iqamah times, and get turn-by-turn directions wherever you are.
 
-<a href="https://linkedin.com/in/nor-elriss-lingasa-1b429a259" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nor-elriss-lingasa-1b429a259" height="30" width="40" /></a>
-<a href="https://fb.com/norelriss.lingasa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="norelriss.lingasa" height="30" width="40" /></a>
-</p>
+## (02) Selected work
 
-<h3 align="left">Languages and Tools:</h3> 
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+**01** &nbsp; **[Al-Bayan-Qur-An](https://github.com/risslingasa/Al-Bayan-Qur-An)** — Al-Bayan Qur'an is an interactive web platform for reading and studying the Holy Qur'an with clear translations, audio recitations, and seamless navigation<br><sub>JavaScript</sub>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=risslee&show_icons=true&locale=en&layout=compact" alt="risslee" /></p>
+**02** &nbsp; **[Masjid-finder](https://github.com/risslingasa/Masjid-finder)** — Locate nearby masjids instantly, check accurate daily prayer and Iqamah times, and get turn-by-turn directions wherever you are<br><sub>JavaScript</sub>
+
+## (03) Toolbox
+
+<p><img src="https://skillicons.dev/icons?i=javascript,typescript,css,html&theme=dark" alt="JavaScript, TypeScript, CSS, HTML" /></p>
+
+## (04) By the numbers
+
+<table>
+<thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
+<tbody>
+<tr><td align="right">42</td><td align="right">0 days</td><td align="right">8 days</td><td align="right">0</td><td align="right">6</td></tr>
+</tbody>
+</table>
+
+<sub>Top languages</sub><br />
+<b>JavaScript</b> 62% &nbsp;·&nbsp; <b>TypeScript</b> 34% &nbsp;·&nbsp; <b>CSS</b> 2% &nbsp;·&nbsp; <b>HTML</b> 1%
+
+## (05) Say hi
+
+<a href="https://github.com/risslingasa">GitHub</a> &nbsp;/&nbsp; <a href="https://risslingasadev.vercel.app/">Website</a>
+
+---
+
+<sub>Creative Developer · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=risslingasa">GitSkins</a></sub>
