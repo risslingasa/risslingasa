@@ -14,9 +14,24 @@ Right now I'm working on **[Masjid-finder](https://github.com/risslingasa/Masjid
 
 **02** &nbsp; **[Masjid-finder](https://github.com/risslingasa/Masjid-finder)** — Locate nearby masjids instantly, check accurate daily prayer and Iqamah times, and get turn-by-turn directions wherever you are<br><sub>JavaScript</sub>
 
-## (03) Toolbox
 
-<p><img src="https://skillicons.dev/icons?i=javascript,typescript,css,html&theme=dark" alt="JavaScript, TypeScript, CSS, HTML" /></p>
+## (03) Tech Stack
+
+**Frontend**
+
+<p><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Bootstrap, Vite" /></p>
+
+**Backend**
+
+<p><img src="https://skillicons.dev/icons?i=nodejs,express,cs,dotnet&theme=dark" alt="Node.js, Express, C#, .NET" /></p>
+
+**Database**
+
+<p><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase&theme=dark" alt="MySQL, PostgreSQL, MongoDB, Supabase" /></p>
+
+**Tools & Deployment**
+
+<p><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel&theme=dark" alt="Git, GitHub, VS Code, Postman, Figma, Vercel" /></p>
 
 ## (04) By the numbers
 
