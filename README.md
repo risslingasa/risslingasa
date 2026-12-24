@@ -51,4 +51,4 @@ Right now I'm working on **[Masjid-finder](https://github.com/risslingasa/Masjid
 
 ---
 
-<sub>Creative Developer · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=risslingasa">GitSkins</a></sub>
+<!-- <sub>Creative Developer · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=risslingasa">GitSkins</a></sub> -->
